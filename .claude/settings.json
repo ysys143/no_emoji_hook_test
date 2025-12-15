@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": ".claude/hooks/remove_emoji.py"
+            "command": "python .claude/hooks/remove_emoji.py"
           }
         ]
       }
