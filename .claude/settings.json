@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python /Users/jaesolshin/Documents/GitHub/no_emoji_hook_test/.claude/hooks/remove_emoji.py && echo \"remove_emoji.py executed\" >> /Users/jaesolshin/Documents/GitHub/no_emoji_hook_test/.claude/hook_debug.log"
+          }
+        ]
+      }
+    ]
+  }
+}
